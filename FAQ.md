@@ -1,4 +1,4 @@
-- **I have Windows, can I use the REAL2021 Starter kit?**  
+- **I have Windows, can I use the REAL2022 Starter kit?**  
     Yes, you can. On Windows, you can easily install Git, Conda and Docker.  
     However, the build.sh is supposed to be run from Linux (Ubuntu) and some libraries of the environment.yml can be tricky to install on Windows. We thus suggest to install a Linux subsystem on Windows (see https://docs.microsoft.com/en-gb/windows/wsl/install-manual). This enables to run an Ubuntu terminal on Windows, you will launch it as a normal application and inside that window it will be as if you were on a Linux system. To visualize the REAL simulation (or other GUIs) launched inside the Linux subsystem, it may be necessary to also run a software the emulates Linux graphic environment, such as VcXsrv (https://sourceforge.net/projects/vcxsrv/).  
 

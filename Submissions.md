@@ -36,7 +36,7 @@ You can de-comment the line `#gpu_support=true` in `build.sh` to change the Dock
 The recipe with GPU support will use the tensorflow base image that has GPU support.  
 This will result in a bigger image, but the submission inside the resulting image will make use of the GPUs when invoked with the `--gpus` flag, i.e.
 ```
-docker run --gpus all -it real2021submission:latest /root/miniconda3/bin/conda run -n real_robots python docker_evaluation.py
+docker run --gpus all -it real2022submission:latest /root/miniconda3/bin/conda run -n real_robots python docker_evaluation.py
 ```
 
 
